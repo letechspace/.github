@@ -1,0 +1,49 @@
+name: Task
+description: Define a specific piece of work.
+type: Task
+
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What outcome do you want to achieve?
+      placeholder: "Enable users to…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: background
+    attributes:
+      label: Background
+      description: What prompted this work?
+      placeholder: "The current process requires…"
+    validations:
+      required: false
+
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Requirements
+      description: What must the work deliver?
+      placeholder: "- The solution must…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: List observable outcomes that confirm completion.
+      placeholder: "- [ ] Given …, when …, then …"
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: List prerequisites or link blocking issues.
+      placeholder: "Depends on … or none known."
+    validations:
+      required: false

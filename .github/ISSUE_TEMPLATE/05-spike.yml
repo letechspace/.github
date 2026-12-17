@@ -1,0 +1,49 @@
+name: Spike
+description: Investigate a question before making a decision.
+type: Spike
+
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What outcome do you want to achieve?
+      placeholder: "Enable users to…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: background
+    attributes:
+      label: Background
+      description: What prompted this work?
+      placeholder: "The current process requires…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: research-questions
+    attributes:
+      label: Research Questions
+      description: Which questions must the investigation answer?
+      placeholder: "- How does … affect …?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope-and-timebox
+    attributes:
+      label: Scope and Timebox
+      description: Define the limits of the investigation and when to stop.
+      placeholder: "Investigate: …\nExclude: …\nTime limit: …"
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: What evidence or recommendations must the investigation produce?
+      placeholder: "- [ ] Document the findings for …\n- [ ] Recommend … based on …"
+    validations:
+      required: true
