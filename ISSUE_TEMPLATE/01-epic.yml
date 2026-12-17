@@ -1,0 +1,56 @@
+
+name: Epic
+description: Define a major initiative or strategic objective.
+type: Epic
+
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What are we trying to achieve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: background
+    attributes:
+      label: Background
+      description: Why is this initiative needed?
+    validations:
+      required: true
+
+  - type: textarea
+    id: value
+    attributes:
+      label: Expected Value
+      description: What business or architectural value will this deliver?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is included and excluded?
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: How will we determine that this Epic is complete?
+      placeholder: |
+        - [ ] First acceptance criterion
+        - [ ] Second acceptance criterion
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Identify dependencies, risks or constraints.
+    validations:
+      required: false
