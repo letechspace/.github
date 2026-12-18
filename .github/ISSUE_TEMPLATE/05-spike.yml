@@ -15,7 +15,7 @@ body:
     id: acceptance-criteria
     attributes:
       label: Acceptance Criteria
-      description: List the outcomes that will confirm completion.
+      # description: List the outcomes that will confirm completion.
       placeholder: "- [ ] Given …, when …, then …"
     validations:
       required: true
@@ -23,7 +23,7 @@ body:
   - type: textarea
     id: notes
     attributes:
-      label: Notes
+      label: Notes (optional)
       placeholder: Add any relevant links, context or constraints.
     validations:
       required: false
