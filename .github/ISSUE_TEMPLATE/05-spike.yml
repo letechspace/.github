@@ -4,38 +4,10 @@ type: Spike
 
 body:
   - type: textarea
-    id: objective
+    id: description
     attributes:
-      label: Objective
-      description: What outcome do you want to achieve?
-      placeholder: "Enable users to…"
-    validations:
-      required: true
-
-  - type: textarea
-    id: background
-    attributes:
-      label: Background
-      description: What prompted this work?
-      placeholder: "The current process requires…"
-    validations:
-      required: true
-
-  - type: textarea
-    id: research-questions
-    attributes:
-      label: Research Questions
-      description: Which questions must the investigation answer?
-      placeholder: "- How does … affect …?"
-    validations:
-      required: true
-
-  - type: textarea
-    id: scope-and-timebox
-    attributes:
-      label: Scope and Timebox
-      description: Define the limits of the investigation and when to stop.
-      placeholder: "Investigate: …\nExclude: …\nTime limit: …"
+      label: Description
+      placeholder: Describe the question to investigate and why it matters.
     validations:
       required: true
 
@@ -43,7 +15,15 @@ body:
     id: acceptance-criteria
     attributes:
       label: Acceptance Criteria
-      description: What evidence or recommendations must the investigation produce?
-      placeholder: "- [ ] Document the findings for …\n- [ ] Recommend … based on …"
+      description: List the outcomes that will confirm completion.
+      placeholder: "- [ ] Given …, when …, then …"
     validations:
       required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      placeholder: Add any relevant links, context or constraints.
+    validations:
+      required: false

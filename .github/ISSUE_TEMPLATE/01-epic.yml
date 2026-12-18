@@ -4,38 +4,10 @@ type: Epic
 
 body:
   - type: textarea
-    id: objective
+    id: description
     attributes:
-      label: Objective
-      description: What outcome do you want to achieve?
-      placeholder: "Enable users to…"
-    validations:
-      required: true
-
-  - type: textarea
-    id: background
-    attributes:
-      label: Background
-      description: What prompted this work?
-      placeholder: "The current process requires…"
-    validations:
-      required: true
-
-  - type: textarea
-    id: expected-value
-    attributes:
-      label: Expected Value
-      description: Who benefits and how will you measure the improvement?
-      placeholder: "Reduce the time spent on…"
-    validations:
-      required: true
-
-  - type: textarea
-    id: scope
-    attributes:
-      label: Scope
-      description: What does this work include and exclude?
-      placeholder: "In scope: …\nOut of scope: …"
+      label: Description
+      placeholder: Describe the initiative and its intended outcome.
     validations:
       required: true
 
@@ -43,16 +15,15 @@ body:
     id: acceptance-criteria
     attributes:
       label: Acceptance Criteria
-      description: List observable outcomes that confirm completion.
+      description: List the outcomes that will confirm completion.
       placeholder: "- [ ] Given …, when …, then …"
     validations:
       required: true
 
   - type: textarea
-    id: dependencies-and-risks
+    id: notes
     attributes:
-      label: Dependencies and Risks
-      description: Identify prerequisites, risks and possible mitigations.
-      placeholder: "Dependencies: …\nRisks and mitigations: …"
+      label: Notes
+      placeholder: Add any relevant links, context or constraints.
     validations:
-      required: true
+      required: false
